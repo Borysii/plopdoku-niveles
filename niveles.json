@@ -1,7 +1,7 @@
 {
- "version": 3,
- "actualizado": "2026-11-15",
- "proxima": "2026-12-01",
+ "version": 4,
+ "actualizado": "2026-12-02",
+ "proxima": "2026-12-15",
  "zonas": [
   {
    "id": "barriletes-2026",
@@ -408,6 +408,128 @@
     {
      "id": "z2026-11-15-20",
      "filas": "aaaccccbbbff/eaadddcccbbf/edddddccchbf/eeggdddcchff/gegggjdchhff/gggiijjjjhhf/iggiijjjjhff/iiiijjjjhhhf/iiiijjjjkkkk/iiijjjjjkkkk/jjjjjjjkkkkk/jjjjjjkkkkll",
+     "tipo": "jefe"
+    }
+   ]
+  },
+  {
+   "id": "z2026-12-02",
+   "especial": false,
+   "nombre": "Baño del lago",
+   "emoji": "🛶",
+   "color": "var(--r11)",
+   "deco": [
+    "🐟",
+    "🌋",
+    "🦆",
+    "🫧"
+   ],
+   "premio": {
+    "id": "p-pescador",
+    "nombre": "Popó pescador",
+    "tipo": "popo",
+    "sombrero": "🎣"
+   },
+   "fecha": "2026-12-02",
+   "niveles": [
+    {
+     "id": "z2026-12-02-01",
+     "filas": "ggaaaccccc/ggaadcccbb/ggdddddcee/ggggdhdeee/ggggfhhhee/ggggffhhhe/ggggfhhhhe/ggggfhhhhe/ggjiihihee/gjjjiiiiee",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-02",
+     "filas": "aaaaaaaabb/aaadacbbbb/aeddaccbbb/eedddcbbbb/geeidccccf/geiidccchf/gjiiiichhh/jjihhhhhhh/jiihhihhhh/jjiiiiiihh",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-03",
+     "filas": "aaaaaaaccc/fbaaaaaacc/fbaadcccce/faaadcdcce/ffffdddhee/fghhhhhhhe/fgghhhhhje/gghhhhhhje/gggghhhhji/gghhhhhjji",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-04",
+     "filas": "cccccccaab/ccccccccbb/cccccccccc/deeecccccc/dfeeceeccc/fffeeeeeec/jffffgehcc/jfifggehhh/jiiighhhhh/jjjighhhhh",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-05",
+     "filas": "daaaaaabbbb/ddadddcbebb/hdddddceeee/hhhdddeeeee/hhhddfeeeee/hhhdffeeege/hhhhhffegge/hhhkkkiigee/hhhkkiiiggg/hhhkiijijgg/hhkkijjjjgg",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-06",
+     "filas": "aaabccccccc/bbbbccccccc/bbbbbbbcccc/bbdgbcccccc/bddggceefff/dddgggiiihf/ddddgggiihh/ddgggigiihh/ddddgiiiiih/ddkiiiijihh/dkkiiiijiih",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-07",
+     "filas": "aaaaaaaaaaaa/aaaaadabbbcc/aaaaaddddbec/aaafadddeeee/hhafffffeffe/haahfffffffi/haahggfffffi/hhahggfffffi/hhhhhgfffiii/jhhhlggggiii/jjjhlglgkkii/jjjllllkkkii",
+     "tipo": "dificil"
+    },
+    {
+     "id": "z2026-12-02-08",
+     "filas": "bbbbbbbaa/bbbbbbbbe/bbbbbbcce/ddffbccce/ffffffhce/iffgghhcc/iggghhhhh/iighhhhhh/iiihhhhhh",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-09",
+     "filas": "daaaaaaaa/dbbbbaaaa/dbbebbcaa/ddeebcccc/ddeebeecc/fdeeeegcc/fdeehhggh/iieeehhhh/iiihhhhhh",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-10",
+     "filas": "caaaaaaaaab/caafbbbbbbb/cfffffbbbbb/ccffffbbdbh/ceeffffgddh/ccfffffggdh/cfffffgghhh/cffffffhhhh/cffffffiiih/cffffiiiiij/kkfffiiijjj",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-11",
+     "filas": "eebcccdaaa/eebbccddaa/eeeccccddd/eeeeccdddd/eeeeeccddd/eeecccddfd/eccccggffh/eciciiffhh/eciiiiffhh/ejjjjihhhh",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-12",
+     "filas": "faaabbbbbdd/fccffbbbddd/fcfffbheeed/fffffhheedd/ffffhhhhegg/fffhhiiiggg/ffffhhiiggg/fffffhiigig/ffhhhhiiiig/fkhhjiiiigg/kkhhjiiiigg",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-13",
+     "filas": "caaaaaaadddd/cbbbaaaddddd/ccbbaaafdddd/cibaaffffeed/iiaaaffffeee/iggggggffffe/ilggggffhjje/ilgkgghhhhjj/ilgkghhhjhjj/llgkgghhjjjj/llkkkghhjjjj/llllkhhjjjjj",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-14",
+     "filas": "cddddaabbbbf/ccdddabbbfff/gceedbbbffff/geeedebfffff/geeeeeffffkf/gegjejjfffkf/gggjjjjhfkkf/jgjjjjjhkkii/jjjjjlkkkkki/jjljllkkkkkk/jjlllkkkkkkk/jjjlllkkkkkk",
+     "tipo": "dificil"
+    },
+    {
+     "id": "z2026-12-02-15",
+     "filas": "bbbaaaaaa/dbbbaaaaa/dbbbbaaca/ddbbeeccc/fdeeeeccc/fiieeeggg/iieeeeegg/iiihheggg/iiiheeggg",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-16",
+     "filas": "bbbbbbaab/bbbbbbbbb/cccbbbbbb/ddcbbbebb/ffffeeeeb/gfffefeee/ggffffffe/ggfhffffe/gghhhfiii",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-17",
+     "filas": "ffcccaabbbb/ffcceeabbbb/ffceeeaabdd/ffffeeaagdd/ffffeeaaggd/fiffkkggggg/iiijkkkkggh/iiijjkkkkgh/iijjjjjkkgg/ijjjjjjkkgg/iijjjjkkkgg",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-18",
+     "filas": "bbaaaaaeeee/bbbbaaaeeee/bbbbaaaeccc/fdbbeeeeccc/fdbhhheecgc/ffjhhhhccgg/jjjjjhhiigg/jjjjjhhiiii/jjjjjjhkkik/jjjjjjjjkkk/jjjjjjjkkkk",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-19",
+     "filas": "dddddddddda/bdddfdddaaa/bdddffccaea/fdddffeeeee/ffdfffggeee/ffdfffgggee/fffffggeeee/jiifiiiiehe/jiifiiiihhk/jjiffikkkhk/jiiiiiikkkk",
+     "tipo": "normal"
+    },
+    {
+     "id": "z2026-12-02-20",
+     "filas": "bbbbaacccccc/fbfbeccecccd/fffeeeeecddd/ffeeeeeecccd/ffeeeeeeecdd/fffeeeeeeccc/fffffgeeeeec/jjjffgeheheh/jjiiigehehhh/jiigggehehhh/jjiijghhhhkk/jjjjjllkkkkk",
      "tipo": "jefe"
     }
    ]
